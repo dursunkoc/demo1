@@ -1,0 +1,182 @@
+src/components/Navbar/Navbar.module.css
+  b1e87b71b1948f49 45-85
+src/components/CartItemRow/index.ts
+  b1e87b71b1948f49 1-2
+.github/agents/senior-frontend-developer.agent.md
+  1a7fb312b8dfce33 3-9,12,14-154
+src/pages/CartPage/index.ts
+  b1e87b71b1948f49 1
+src/components/ProductTable/ProductTable.module.css
+  b1e87b71b1948f49 52-85
+  20d0c7e8bac0cf71 1-4,7-11,13-16,19-21,24-25,27-28,31-33,35-43
+src/components/CartSummary/CartSummary.types.ts
+  b1e87b71b1948f49 1-10
+src/main.tsx
+  20d0c7e8bac0cf71 3-4,9-11
+.github/instructions/010-clean-code-systems.instructions.md
+  1794d7dc85b53379 1-340
+.github/instructions/001-clean-code-meaningful-names.instructions.md
+  1794d7dc85b53379 1-390
+src/components/Navbar/Navbar.tsx
+  b1e87b71b1948f49 5,18-28
+  a9a1e1b7f01e02c3 1-4,6-7,9-17,29-31
+src/components/CartSummary/CartSummary.tsx
+  b1e87b71b1948f49 1-29
+src/data/products.mock.ts
+  20d0c7e8bac0cf71 1-4,6-12
+src/store/features/product/productSlice.ts
+  20d0c7e8bac0cf71 1-30
+.github/instructions/011-clean-code-emergence.instructions.md
+  1794d7dc85b53379 1-277
+src/store/features/cart/cart.selectors.ts
+  b1e87b71b1948f49 1-21
+src/vite-env.d.ts
+  20d0c7e8bac0cf71 1-6
+.github/skills/generate-component/SKILL.md
+  1f1c222983da504c 4,7,9-378
+src/components/CartSummary/index.ts
+  b1e87b71b1948f49 1-2
+src/App.tsx
+  20d0c7e8bac0cf71 10
+  b1e87b71b1948f49 1-7,11-13,15-16,24-43,46-55,60
+  a9a1e1b7f01e02c3 8-9,14,17-22,44-45,56-57
+src/store/features/product/index.ts
+  20d0c7e8bac0cf71 1-3
+.github/instructions/002-clean-code-functions.instructions.md
+  1794d7dc85b53379 1-447
+.github/instructions/005-clean-code-objects-data-structures.instructions.md
+  1794d7dc85b53379 1-295
+src/components/Navbar/Navbar.types.ts
+  a9a1e1b7f01e02c3 1-10,17
+  b1e87b71b1948f49 11-16
+src/store/index.ts
+  20d0c7e8bac0cf71 1-2,4-7,9-13
+  b1e87b71b1948f49 3,8
+src/components/CartItemRow/CartItemRow.types.ts
+  b1e87b71b1948f49 1-12
+src/components/ProductTable/index.ts
+  20d0c7e8bac0cf71 1-2
+src/store/features/cart/index.ts
+  b1e87b71b1948f49 1-10
+src/components/CartItemRow/CartItemRow.tsx
+  b1e87b71b1948f49 1-39
+src/components/ProductTable/ProductTable.tsx
+  b1e87b71b1948f49 1-2,6-11,28-34
+  20d0c7e8bac0cf71 17-27,35-36
+.github/instructions/009-clean-code-classes.instructions.md
+  1794d7dc85b53379 1-364
+src/store/features/cart/cartSlice.ts
+  b1e87b71b1948f49 1-38
+.github/instructions/007-clean-code-boundaries.instructions.md
+  1794d7dc85b53379 1-294
+.github/instructions/003-clean-code-comments.instructions.md
+  1794d7dc85b53379 1-304
+src/store/features/product/product.types.ts
+  20d0c7e8bac0cf71 1-17
+src/store/hooks.ts
+  20d0c7e8bac0cf71 1-7
+src/pages/CartPage/CartPage.module.css
+  b1e87b71b1948f49 1-47
+src/store/features/cart/cart.types.ts
+  b1e87b71b1948f49 1-19
+src/pages/ProductsPage/index.ts
+  20d0c7e8bac0cf71 1
+  b1e87b71b1948f49 2
+src/store/features/product/product.selectors.ts
+  20d0c7e8bac0cf71 1-11
+.github/instructions/006-clean-code-error-handling.instructions.md
+  1794d7dc85b53379 1-366
+src/components/Navbar/index.ts
+  a9a1e1b7f01e02c3 1-2
+src/pages/ProductsPage/ProductsPage.tsx
+  b1e87b71b1948f49 6,8-15,32
+  20d0c7e8bac0cf71 1-5,7,16-31,33-36
+src/components/ProductTable/ProductTable.types.ts
+  b1e87b71b1948f49 6-9
+  20d0c7e8bac0cf71 1-5,10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.17",
+  "base_commit_sha": "ac5596b7b34356bcc3dc7507548a9e9108c38ab4",
+  "prompts": {
+    "1794d7dc85b53379": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "44d0c07c-55e5-4e29-8184-e2b4d5d8933d",
+        "model": "copilot/claude-sonnet-4.6"
+      },
+      "human_author": "DURSUN KOC <dursun.koc@turkcell.com.tr>",
+      "messages": [],
+      "total_additions": 3524,
+      "total_deletions": 0,
+      "accepted_lines": 3077,
+      "overriden_lines": 0
+    },
+    "1a7fb312b8dfce33": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "9d45083b-da12-494c-9ee8-0c22f7c2d69e",
+        "model": "unknown"
+      },
+      "human_author": "DURSUN KOC <dursun.koc@turkcell.com.tr>",
+      "messages": [],
+      "total_additions": 149,
+      "total_deletions": 5,
+      "accepted_lines": 149,
+      "overriden_lines": 0
+    },
+    "1f1c222983da504c": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "9a8ddb54-e71c-4e31-bfc4-5ea419a7e145",
+        "model": "unknown"
+      },
+      "human_author": "DURSUN KOC <dursun.koc@turkcell.com.tr>",
+      "messages": [],
+      "total_additions": 372,
+      "total_deletions": 2,
+      "accepted_lines": 372,
+      "overriden_lines": 0
+    },
+    "20d0c7e8bac0cf71": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "a46759f2-3c72-4c49-a4e8-7eda6d3a9bfe",
+        "model": "copilot/claude-sonnet-4.6"
+      },
+      "human_author": "DURSUN KOC <dursun.koc@turkcell.com.tr>",
+      "messages": [],
+      "total_additions": 293,
+      "total_deletions": 74,
+      "accepted_lines": 182,
+      "overriden_lines": 1
+    },
+    "a9a1e1b7f01e02c3": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "24e69da8-c94a-4cf5-8638-9b5c6f5bce3a",
+        "model": "copilot/claude-sonnet-4.6"
+      },
+      "human_author": "DURSUN KOC <dursun.koc@turkcell.com.tr>",
+      "messages": [],
+      "total_additions": 91,
+      "total_deletions": 1,
+      "accepted_lines": 44,
+      "overriden_lines": 1
+    },
+    "b1e87b71b1948f49": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "bd4531ab-8703-4c01-9dc8-db36647be2c5",
+        "model": "copilot/claude-sonnet-4.6"
+      },
+      "human_author": "DURSUN KOC <dursun.koc@turkcell.com.tr>",
+      "messages": [],
+      "total_additions": 399,
+      "total_deletions": 9,
+      "accepted_lines": 398,
+      "overriden_lines": 0
+    }
+  }
+}
