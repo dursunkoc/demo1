@@ -19,3 +19,9 @@ export const selectCartIsEmpty = createSelector(
   selectCartItems,
   (items) => items.length === 0,
 );
+
+/** Sepetteki benzersiz (unique) ürün sayısını döner. */
+export const selectCartUniqueItemCount = createSelector(
+  selectCartItems,
+  (items) => items.length,
+);

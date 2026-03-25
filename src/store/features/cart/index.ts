@@ -6,5 +6,6 @@ export {
   selectCartIsEmpty,
   selectCartIsLoading,
   selectCartError,
+  selectCartUniqueItemCount,
 } from './cart.selectors';
 export type { CartItem, CartState } from './cart.types';

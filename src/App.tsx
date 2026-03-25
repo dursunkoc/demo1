@@ -2,8 +2,8 @@ import { useState, useCallback, useMemo } from 'react';
 import { useAppDispatch, useAppSelector } from './store/hooks';
 import {
   addItem,
-  selectCartCount,
   selectCartItems,
+  selectCartUniqueItemCount,
 } from './store/features/cart';
 import { Navbar } from './components/Navbar';
 import type { NavItem } from './components/Navbar';
@@ -23,7 +23,7 @@ const NAV_ITEMS: NavItem[] = [
 function App() {
   const dispatch = useAppDispatch();
   const [activePage, setActivePage] = useState<Page>('products');
-  const cartCount = useAppSelector(selectCartCount);
+  const cartCount = useAppSelector(selectCartUniqueItemCount);
   const cartItems = useAppSelector(selectCartItems);
 
   const cartItemIds = useMemo(
