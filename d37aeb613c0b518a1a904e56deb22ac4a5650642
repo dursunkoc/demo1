@@ -1,0 +1,27 @@
+src/store/features/cart/cart.selectors.ts
+  dec8e23301a18bc1 22-27
+src/store/features/cart/index.ts
+  dec8e23301a18bc1 9
+src/App.tsx
+  dec8e23301a18bc1 6,26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.17",
+  "base_commit_sha": "d37aeb613c0b518a1a904e56deb22ac4a5650642",
+  "prompts": {
+    "dec8e23301a18bc1": {
+      "agent_id": {
+        "tool": "github-copilot",
+        "id": "0bb5266e-b9c0-4e68-b4a5-5e9cbe36eb19",
+        "model": "unknown"
+      },
+      "human_author": "DURSUN KOC <dursun.koc@turkcell.com.tr>",
+      "messages": [],
+      "total_additions": 9,
+      "total_deletions": 2,
+      "accepted_lines": 9,
+      "overriden_lines": 0
+    }
+  }
+}
