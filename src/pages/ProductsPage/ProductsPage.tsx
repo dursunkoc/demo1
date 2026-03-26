@@ -8,11 +8,9 @@ import type { Product } from '../../store/features/product/product.types';
 export interface ProductsPageProps {
   /** Sepete ürün ekleme callback'i */
   onAddToCart: (product: Product) => void;
-  /** Sepette bulunan ürün id'leri kümesi */
-  cartItemIds: Set<string>;
 }
 
-export const ProductsPage: FC<ProductsPageProps> = ({ onAddToCart, cartItemIds }) => {
+export const ProductsPage: FC<ProductsPageProps> = ({ onAddToCart }) => {
   const dispatch = useAppDispatch();
   const products = useAppSelector(selectProductItems);
   const isLoading = useAppSelector(selectProductIsLoading);
@@ -29,7 +27,7 @@ export const ProductsPage: FC<ProductsPageProps> = ({ onAddToCart, cartItemIds }
       {isLoading ? (
         <p>Yükleniyor...</p>
       ) : (
-        <ProductTable products={products} onAddToCart={onAddToCart} cartItemIds={cartItemIds} />
+        <ProductTable products={products} onAddToCart={onAddToCart} />
       )}
     </main>
   );

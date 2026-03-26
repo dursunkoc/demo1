@@ -5,6 +5,4 @@ export interface ProductTableProps {
   products: Product[];
   /** Sepete ekle callback'i */
   onAddToCart: (product: Product) => void;
-  /** Sepette bulunan ürün id'leri kümesi */
-  cartItemIds: Set<string>;
 }

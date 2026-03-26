@@ -67,19 +67,4 @@
   background: #1d4ed8;
 }
 
-.addedBtn {
-  margin-top: auto;
-  padding: 8px 12px;
-  background: #16a34a;
-  color: #fff;
-  border: none;
-  border-radius: 6px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background 0.15s;
-}
 
-.addedBtn:hover {
-  background: #15803d;
-}

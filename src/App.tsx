@@ -1,10 +1,7 @@
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback } from 'react';
 import { useAppDispatch, useAppSelector } from './store/hooks';
-import {
-  addItem,
-  selectCartItems,
-  selectCartUniqueItemCount,
-} from './store/features/cart';
+import { addItem, selectCartUniqueItemCount } from './store/features/cart';
+import { Toast, useToast } from './components/Toast';
 import { Navbar } from './components/Navbar';
 import type { NavItem } from './components/Navbar';
 import { ProductsPage } from './pages/ProductsPage';
@@ -24,19 +21,15 @@ function App() {
   const dispatch = useAppDispatch();
   const [activePage, setActivePage] = useState<Page>('products');
   const cartCount = useAppSelector(selectCartUniqueItemCount);
-  const cartItems = useAppSelector(selectCartItems);
-
-  const cartItemIds = useMemo(
-    () => new Set(cartItems.map((item) => item.id)),
-    [cartItems],
-  );
+  const { message, isVisible, showToast } = useToast();
 
   const handleAddToCart = useCallback(
     (product: Product) => {
       const cartItem: CartItem = { ...product, quantity: 1 };
       dispatch(addItem(cartItem));
+      showToast(`"${product.name}" sepete eklendi!`);
     },
-    [dispatch],
+    [dispatch, showToast],
   );
 
   const handleNavigate = useCallback((page: Page) => setActivePage(page), []);
@@ -50,9 +43,10 @@ function App() {
         onNavigate={handleNavigate}
       />
       {activePage === 'products' && (
-        <ProductsPage onAddToCart={handleAddToCart} cartItemIds={cartItemIds} />
+        <ProductsPage onAddToCart={handleAddToCart} />
       )}
       {activePage === 'cart' && <CartPage />}
+      <Toast message={message} isVisible={isVisible} />
     </div>
   );
 }

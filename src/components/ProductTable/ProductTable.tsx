@@ -3,7 +3,7 @@ import type { Product } from '../../store/features/product/product.types';
 import type { ProductTableProps } from './ProductTable.types';
 import styles from './ProductTable.module.css';
 
-export const ProductTable: FC<ProductTableProps> = memo(({ products, onAddToCart, cartItemIds }) => {
+export const ProductTable: FC<ProductTableProps> = memo(({ products, onAddToCart }) => {
   const handleAddToCart = useCallback(
     (product: Product) => () => onAddToCart(product),
     [onAddToCart],
@@ -27,10 +27,10 @@ export const ProductTable: FC<ProductTableProps> = memo(({ products, onAddToCart
           </p>
           <button
             type="button"
-            className={cartItemIds.has(product.id) ? styles.addedBtn : styles.addBtn}
+            className={styles.addBtn}
             onClick={handleAddToCart(product)}
           >
-            {cartItemIds.has(product.id) ? '✓ Sepete Eklendi' : 'Sepete Ekle'}
+            Sepete Ekle
           </button>
         </div>
       ))}
